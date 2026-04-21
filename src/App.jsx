@@ -1,11 +1,13 @@
-import BookingForm from './BookingForm';
+import BookingForm from "./BookingForm";
+import "./App.css";
 
 function App() {
   return (
-    <div>
+    <main>
+      <h1>Little Lemon Reservation</h1>
       <BookingForm />
-    </div>
-  )
+    </main>
+  );
 }
 
-export default App
+export default App;
